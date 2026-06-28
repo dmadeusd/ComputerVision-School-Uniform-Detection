@@ -29,4 +29,4 @@ To run the training script successfully, you need the dataset annotated in **Pas
 7. You should see `train`, `valid`, and `test` folders containing both the `.jpg` images and the `.xml` annotations.
 8. Move these `train`, `valid`, and `test` folders directly into the root directory of this project.
 
-# To Run the application just run it in visual studio code and the model will automatically trained but make sure you guys allowed the camera on
+# To Run the application just run it in visual studio code and the model will automatically trained (the training should be around 5-10 minutes) but make sure you guys allowed the camera on
